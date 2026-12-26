@@ -1,0 +1,25 @@
+policy_version: "1.0"
+
+thresholds:
+  auto_approve_max_usd: 75.00
+  mandatory_escalation_usd: 250.00
+  math_mismatch_tolerance_usd: 0.50
+  min_extraction_confidence: 0.75
+
+restricted_keywords:
+  - alcohol
+  - beer
+  - wine
+  - vodka
+  - whiskey
+  - cocktail
+  - tequila
+  - tobacco
+  - cigarette
+  - vape
+  - casino
+  - lottery
+
+required_fields:
+  - merchant
+  - total

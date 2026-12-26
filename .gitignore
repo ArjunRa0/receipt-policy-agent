@@ -1,0 +1,9 @@
+# Local data and credentials
+data/
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
