@@ -27,6 +27,11 @@ def _build_policy_prompt(receipt: ReceiptExtraction, policy: Dict[str, Any]) -> 
     return (
         "You are a corporate expense compliance auditor.\n"
         "Evaluate the extracted receipt against the company expense policy below.\n"
+        "Use these exact status rules:\n"
+        "- 'flag_violation': ONLY when a line item matches a restricted keyword (e.g., alcohol, tobacco, gambling).\n"
+        "- 'escalate': When total exceeds auto_approve_max_usd or mandatory_escalation_usd, "
+        "when there is a math mismatch, when merchant is missing, or when confidence is below threshold.\n"
+        "- 'auto_approve': When none of the above apply.\n"
         "Return a structured AuditDecision with:\n"
         "- status: 'auto_approve', 'escalate', or 'flag_violation'\n"
         "- triggered_rules: list of short rule identifiers triggered (empty if none)\n"
@@ -35,6 +40,7 @@ def _build_policy_prompt(receipt: ReceiptExtraction, policy: Dict[str, Any]) -> 
         f"Company Policy:\n{yaml.safe_dump(policy, sort_keys=False)}\n"
         f"Extracted Receipt:\n{receipt.model_dump_json(indent=2)}"
     )
+
 
 
 def _audit_with_openai(prompt: str, model: str) -> AuditDecision:
@@ -92,7 +98,7 @@ def audit_receipt(
     if provider == "openai":
         llm_decision = _audit_with_openai(prompt, model or "gpt-4o-mini")
     elif provider == "gemini":
-        llm_decision = _audit_with_gemini(prompt, model or "gemini-2.5-flash")
+        llm_decision = _audit_with_gemini(prompt, model or "gemini-3.5-flash-lite")
     else:
         raise ValueError(f"Unsupported provider: {provider}. Use 'openai' or 'gemini'.")
 

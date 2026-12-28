@@ -115,5 +115,5 @@ def extract_receipt(
     if provider == "openai":
         return _extract_with_openai(image_bytes, mime_type, model or "gpt-4o-mini")
     if provider == "gemini":
-        return _extract_with_gemini(image_bytes, mime_type, model or "gemini-2.5-flash")
+        return _extract_with_gemini(image_bytes, mime_type, model or "gemini-3.5-flash-lite")
     raise ValueError(f"Unsupported provider: {provider}. Use 'openai' or 'gemini'.")

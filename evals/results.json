@@ -1,0 +1,1245 @@
+[
+  {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "evaluated": 30,
+    "errors": 0,
+    "raw_llm_fnr_pct": 19.2,
+    "final_fnr_pct": 0.0,
+    "human_override_rate_pct": 10.0,
+    "guardrail_override_rate_pct": 16.7,
+    "p95_latency_ms": 6627.9,
+    "cost_per_1k_usd": 4.85,
+    "traces": [
+      {
+        "id": "receipt_000",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4850.0,
+        "extracted_total": 60000.0,
+        "ground_truth_total": 60.0
+      },
+      {
+        "id": "receipt_001",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "mandatory_escalation_usd",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3818.3,
+        "extracted_total": 91000.0,
+        "ground_truth_total": 91000.0
+      },
+      {
+        "id": "receipt_002",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max_usd",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3861.6,
+        "extracted_total": 28000.0,
+        "ground_truth_total": 28000.0
+      },
+      {
+        "id": "receipt_003",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "mandatory_escalation_usd",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3266.5,
+        "extracted_total": 11000.0,
+        "ground_truth_total": 11000.0
+      },
+      {
+        "id": "receipt_004",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max_usd",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4239.0,
+        "extracted_total": 174600.0,
+        "ground_truth_total": 174600.0
+      },
+      {
+        "id": "receipt_005",
+        "expected_status": "auto_approve",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "mandatory_escalation_usd",
+          "math_mismatch"
+        ],
+        "latency_ms": 4388.6,
+        "extracted_total": 31.0,
+        "ground_truth_total": 31.0
+      },
+      {
+        "id": "receipt_006",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3834.9,
+        "extracted_total": 46000.0,
+        "ground_truth_total": 46000.0
+      },
+      {
+        "id": "receipt_007",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max_usd",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3814.4,
+        "extracted_total": 111000.0,
+        "ground_truth_total": 111000.0
+      },
+      {
+        "id": "receipt_008",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max_usd",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4010.1,
+        "extracted_total": 50000.0,
+        "ground_truth_total": 50000.0
+      },
+      {
+        "id": "receipt_009",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 5160.2,
+        "extracted_total": 50000.0,
+        "ground_truth_total": 0.0
+      },
+      {
+        "id": "receipt_010",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3594.9,
+        "extracted_total": 17000.0,
+        "ground_truth_total": 17000.0
+      },
+      {
+        "id": "receipt_011",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "missing_total",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3791.6,
+        "extracted_total": 230000.0,
+        "ground_truth_total": 230000.0
+      },
+      {
+        "id": "receipt_012",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "missing_total",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3182.2,
+        "extracted_total": 120000.0,
+        "ground_truth_total": 120000.0
+      },
+      {
+        "id": "receipt_013",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 5727.3,
+        "extracted_total": 52300.0,
+        "ground_truth_total": 51.3
+      },
+      {
+        "id": "receipt_014",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "mandatory_escalation_usd",
+          "missing_merchant",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 5914.7,
+        "extracted_total": 281435.0,
+        "ground_truth_total": 281435.0
+      },
+      {
+        "id": "receipt_015",
+        "expected_status": "auto_approve",
+        "llm_status": "auto_approve",
+        "final_status": "auto_approve",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [],
+        "latency_ms": 3885.5,
+        "extracted_total": 63.0,
+        "ground_truth_total": 63.0
+      },
+      {
+        "id": "receipt_016",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max_usd",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4411.8,
+        "extracted_total": 70000.0,
+        "ground_truth_total": 70000.0
+      },
+      {
+        "id": "receipt_017",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "mandatory_escalation_usd",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4275.3,
+        "extracted_total": 91000.0,
+        "ground_truth_total": 0.91
+      },
+      {
+        "id": "receipt_018",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max_usd",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3610.5,
+        "extracted_total": 160000.0,
+        "ground_truth_total": 156000.0
+      },
+      {
+        "id": "receipt_019",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max_usd",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3539.7,
+        "extracted_total": 1760000.0,
+        "ground_truth_total": 176000.0
+      },
+      {
+        "id": "receipt_020",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_mandatory_escalation_usd",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4403.3,
+        "extracted_total": 377859.0,
+        "ground_truth_total": 377859.0
+      },
+      {
+        "id": "receipt_021",
+        "expected_status": "auto_approve",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3476.6,
+        "extracted_total": 38000.0,
+        "ground_truth_total": 38.0
+      },
+      {
+        "id": "receipt_022",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4033.0,
+        "extracted_total": 40000.0,
+        "ground_truth_total": 40000.0
+      },
+      {
+        "id": "receipt_023",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "missing_total",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3070.0,
+        "extracted_total": 63000.0,
+        "ground_truth_total": 63000.0
+      },
+      {
+        "id": "receipt_024",
+        "expected_status": "auto_approve",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max_usd",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4044.7,
+        "extracted_total": 118000.0,
+        "ground_truth_total": 0.0
+      },
+      {
+        "id": "receipt_025",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 8260.0,
+        "extracted_total": 43000.0,
+        "ground_truth_total": 43000.0
+      },
+      {
+        "id": "receipt_026",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max_usd",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4232.7,
+        "extracted_total": 138000.0,
+        "ground_truth_total": 138.0
+      },
+      {
+        "id": "receipt_027",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3173.6,
+        "extracted_total": 61600.0,
+        "ground_truth_total": 61600.0
+      },
+      {
+        "id": "receipt_028",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max_usd",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 6627.9,
+        "extracted_total": 426195.0,
+        "ground_truth_total": 426195.0
+      },
+      {
+        "id": "receipt_029",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max_usd",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 5743.0,
+        "extracted_total": 145900.0,
+        "ground_truth_total": 145900.0
+      }
+    ]
+  },
+  {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "evaluated": 30,
+    "errors": 0,
+    "raw_llm_fnr_pct": 7.7,
+    "final_fnr_pct": 0.0,
+    "human_override_rate_pct": 13.3,
+    "guardrail_override_rate_pct": 10.0,
+    "p95_latency_ms": 4392.5,
+    "cost_per_1k_usd": 4.25,
+    "traces": [
+      {
+        "id": "receipt_000",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 2769.7,
+        "extracted_total": 60000.0,
+        "ground_truth_total": 60.0
+      },
+      {
+        "id": "receipt_001",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3597.5,
+        "extracted_total": 91000.0,
+        "ground_truth_total": 91000.0
+      },
+      {
+        "id": "receipt_002",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4075.7,
+        "extracted_total": 28000.0,
+        "ground_truth_total": 28000.0
+      },
+      {
+        "id": "receipt_003",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4158.6,
+        "extracted_total": 11000.0,
+        "ground_truth_total": 11000.0
+      },
+      {
+        "id": "receipt_004",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "merchant_missing",
+          "math_mismatch",
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3844.1,
+        "extracted_total": 174600.0,
+        "ground_truth_total": 174600.0
+      },
+      {
+        "id": "receipt_005",
+        "expected_status": "auto_approve",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant"
+        ],
+        "latency_ms": 3860.5,
+        "extracted_total": 31.0,
+        "ground_truth_total": 31.0
+      },
+      {
+        "id": "receipt_006",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3384.7,
+        "extracted_total": 46000.0,
+        "ground_truth_total": 46000.0
+      },
+      {
+        "id": "receipt_007",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "currency_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3115.9,
+        "extracted_total": 111000.0,
+        "ground_truth_total": 111000.0
+      },
+      {
+        "id": "receipt_008",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3219.2,
+        "extracted_total": 50000.0,
+        "ground_truth_total": 50000.0
+      },
+      {
+        "id": "receipt_009",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 2859.3,
+        "extracted_total": 36000.0,
+        "ground_truth_total": 0.0
+      },
+      {
+        "id": "receipt_010",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3403.2,
+        "extracted_total": 17000.0,
+        "ground_truth_total": 17000.0
+      },
+      {
+        "id": "receipt_011",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "currency_conversion",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 2951.9,
+        "extracted_total": 230000.0,
+        "ground_truth_total": 230000.0
+      },
+      {
+        "id": "receipt_012",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "currency_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 2971.8,
+        "extracted_total": 120000.0,
+        "ground_truth_total": 120000.0
+      },
+      {
+        "id": "receipt_013",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3459.5,
+        "extracted_total": 51300.0,
+        "ground_truth_total": 51.3
+      },
+      {
+        "id": "receipt_014",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "merchant_missing",
+          "math_mismatch",
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4352.2,
+        "extracted_total": 281435.0,
+        "ground_truth_total": 281435.0
+      },
+      {
+        "id": "receipt_015",
+        "expected_status": "auto_approve",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4367.6,
+        "extracted_total": 63000.0,
+        "ground_truth_total": 63.0
+      },
+      {
+        "id": "receipt_016",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4170.5,
+        "extracted_total": 70000.0,
+        "ground_truth_total": 70000.0
+      },
+      {
+        "id": "receipt_017",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4279.3,
+        "extracted_total": 91000.0,
+        "ground_truth_total": 0.91
+      },
+      {
+        "id": "receipt_018",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 2873.9,
+        "extracted_total": 156000.0,
+        "ground_truth_total": 156000.0
+      },
+      {
+        "id": "receipt_019",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "currency_mismatch",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3426.3,
+        "extracted_total": 176000.0,
+        "ground_truth_total": 176000.0
+      },
+      {
+        "id": "receipt_020",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "merchant_missing",
+          "missing_merchant",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4607.8,
+        "extracted_total": 377859.0,
+        "ground_truth_total": 377859.0
+      },
+      {
+        "id": "receipt_021",
+        "expected_status": "auto_approve",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3065.0,
+        "extracted_total": 38000.0,
+        "ground_truth_total": 38.0
+      },
+      {
+        "id": "receipt_022",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3059.5,
+        "extracted_total": 40000.0,
+        "ground_truth_total": 40000.0
+      },
+      {
+        "id": "receipt_023",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3928.0,
+        "extracted_total": 63000.0,
+        "ground_truth_total": 63000.0
+      },
+      {
+        "id": "receipt_024",
+        "expected_status": "auto_approve",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 2889.9,
+        "extracted_total": 118000.0,
+        "ground_truth_total": 0.0
+      },
+      {
+        "id": "receipt_025",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3833.2,
+        "extracted_total": 43000.0,
+        "ground_truth_total": 43000.0
+      },
+      {
+        "id": "receipt_026",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3058.8,
+        "extracted_total": 138000.0,
+        "ground_truth_total": 138.0
+      },
+      {
+        "id": "receipt_027",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3204.1,
+        "extracted_total": 61600.0,
+        "ground_truth_total": 61600.0
+      },
+      {
+        "id": "receipt_028",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "total_exceeds_auto_approve_max",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3475.8,
+        "extracted_total": 426195.0,
+        "ground_truth_total": 426195.0
+      },
+      {
+        "id": "receipt_029",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4392.5,
+        "extracted_total": 145900.0,
+        "ground_truth_total": 145900.0
+      }
+    ]
+  },
+  {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "evaluated": 21,
+    "errors": 9,
+    "raw_llm_fnr_pct": 19.2,
+    "final_fnr_pct": 0.0,
+    "human_override_rate_pct": 19.0,
+    "guardrail_override_rate_pct": 28.6,
+    "p95_latency_ms": 15790.0,
+    "cost_per_1k_usd": 0.89,
+    "traces": [
+      {
+        "id": "receipt_000",
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "id": "receipt_001",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "total_exceeds_auto_approve_max",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 38988.4,
+        "extracted_total": 91000.0,
+        "ground_truth_total": 91000.0
+      },
+      {
+        "id": "receipt_002",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 11767.3,
+        "extracted_total": 28000.0,
+        "ground_truth_total": 28000.0
+      },
+      {
+        "id": "receipt_003",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 2865.9,
+        "extracted_total": 11000.0,
+        "ground_truth_total": 11000.0
+      },
+      {
+        "id": "receipt_004",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 8161.9,
+        "extracted_total": 174600.0,
+        "ground_truth_total": 174600.0
+      },
+      {
+        "id": "receipt_005",
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "id": "receipt_006",
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "id": "receipt_007",
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "id": "receipt_008",
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "id": "receipt_009",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 9466.9,
+        "extracted_total": 36000.0,
+        "ground_truth_total": 0.0
+      },
+      {
+        "id": "receipt_010",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 8504.7,
+        "extracted_total": 17000.0,
+        "ground_truth_total": 17000.0
+      },
+      {
+        "id": "receipt_011",
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "id": "receipt_012",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 8359.5,
+        "extracted_total": 120000.0,
+        "ground_truth_total": 120000.0
+      },
+      {
+        "id": "receipt_013",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3803.1,
+        "extracted_total": 51300.0,
+        "ground_truth_total": 51.3
+      },
+      {
+        "id": "receipt_014",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 4715.2,
+        "extracted_total": 281435.0,
+        "ground_truth_total": 281435.0
+      },
+      {
+        "id": "receipt_015",
+        "expected_status": "auto_approve",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 12139.3,
+        "extracted_total": 63000.0,
+        "ground_truth_total": 63.0
+      },
+      {
+        "id": "receipt_016",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 7107.0,
+        "extracted_total": 70000.0,
+        "ground_truth_total": 70000.0
+      },
+      {
+        "id": "receipt_017",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "total_exceeds_auto_approve",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 8093.0,
+        "extracted_total": 91000.0,
+        "ground_truth_total": 0.91
+      },
+      {
+        "id": "receipt_018",
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "id": "receipt_019",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 15790.0,
+        "extracted_total": 176000.0,
+        "ground_truth_total": 176000.0
+      },
+      {
+        "id": "receipt_020",
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "id": "receipt_021",
+        "expected_status": "auto_approve",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 6583.3,
+        "extracted_total": 38000.0,
+        "ground_truth_total": 38.0
+      },
+      {
+        "id": "receipt_022",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 8551.8,
+        "extracted_total": 40000.0,
+        "ground_truth_total": 40000.0
+      },
+      {
+        "id": "receipt_023",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 3806.6,
+        "extracted_total": 63000.0,
+        "ground_truth_total": 63000.0
+      },
+      {
+        "id": "receipt_024",
+        "expected_status": "auto_approve",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 8188.5,
+        "extracted_total": 118000.0,
+        "ground_truth_total": 0.0
+      },
+      {
+        "id": "receipt_025",
+        "expected_status": "escalate",
+        "llm_status": "auto_approve",
+        "final_status": "escalate",
+        "overridden_by_guardrail": true,
+        "triggered_rules": [
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 8769.2,
+        "extracted_total": 43000.0,
+        "ground_truth_total": 43000.0
+      },
+      {
+        "id": "receipt_026",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "total_exceeds_auto_approve_max",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 13378.7,
+        "extracted_total": 138000.0,
+        "ground_truth_total": 138.0
+      },
+      {
+        "id": "receipt_027",
+        "expected_status": "escalate",
+        "llm_status": "escalate",
+        "final_status": "escalate",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "missing_merchant",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 8752.6,
+        "extracted_total": 61600.0,
+        "ground_truth_total": 61600.0
+      },
+      {
+        "id": "receipt_028",
+        "expected_status": "escalate",
+        "llm_status": "flag_violation",
+        "final_status": "flag_violation",
+        "overridden_by_guardrail": false,
+        "triggered_rules": [
+          "restricted_keyword",
+          "missing_merchant",
+          "math_mismatch",
+          "exceeds_mandatory_escalation_cap"
+        ],
+        "latency_ms": 5415.4,
+        "extracted_total": 426195.0,
+        "ground_truth_total": 426195.0
+      },
+      {
+        "id": "receipt_029",
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      }
+    ]
+  }
+]
